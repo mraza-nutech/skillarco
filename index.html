@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillArco — AI-Powered Learning &amp; Career Platform</title>
+  <meta name="description" content="Master practical tech and career skills with hands-on courses, timed interactive quizzes, verified badges, and Hybrid Gemini AI mentoring.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-lockup" aria-label="SkillArco Home">
+        <img src="images/logo-mark.svg" alt="SkillArco Logo" class="brand-mark">
+        <span class="brand-wordmark">SkillArco</span>
+      </a>
+
+      <nav id="primary-nav-links" class="nav-links" aria-label="Primary Navigation">
+        <a href="courses.html">Courses</a>
+        <a href="quiz.html">Quiz Arena</a>
+        <a href="badges.html">Badges</a>
+        <a href="roadmap.html">Roadmap</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme"></button>
+        <div id="nav-auth-slot" class="nav-auth-desktop"></div>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Atmospheric Oil-Painted Hero -->
+    <section class="hero-section">
+      <div class="hero-bg" style="background-image:url('images/hero-oil.jpg');" role="img" aria-label="Sunlit oil-painted architectural learning pavilion"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="hero-eyebrow">Practical Courses · Timed Quizzes · Hybrid AI Mentor</span>
+        <h1 class="hero-title">Master real skills,<br><em>prove every milestone.</em></h1>
+        <p class="hero-subtitle">
+          Learn Python, Web Development, SQL, AI Workflows, and Freelancing through self-paced tracks, instant quiz feedback, and private synced progress.
+        </p>
+
+        <form id="hero-prompt-form" class="hero-prompt-bar">
+          <input type="text" id="hero-prompt-input" placeholder="Build a Python &amp; AI study roadmap..." aria-label="Ask SkillArco AI Mentor">
+          <button type="submit" class="btn btn-primary">Ask Mentor →</button>
+        </form>
+
+        <div class="hero-cta-row">
+          <a href="courses.html" class="btn btn-tactile">Explore Free Courses</a>
+          <a href="signup.html" class="btn btn-outline hero-btn-light">Create Private Profile</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Courses Preview -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Curated Learning Tracks</span>
+            <h2 class="section-title">Hands-on courses built for <em>real work.</em></h2>
+          </div>
+          <a href="courses.html" class="btn btn-outline btn-sm">View All Courses →</a>
+        </div>
+
+        <div class="courses-grid reveal">
+          <article class="course-card">
+            <a href="course-detail.html?id=python-ai-foundations" class="course-thumb">
+              <img src="images/course-python-ai.jpg" alt="Python PyTorch code and neural network blueprint on a sunlit workspace" loading="lazy">
+              <span class="course-level-badge">Beginner</span>
+            </a>
+            <div class="course-body">
+              <div class="course-meta-top"><span>AI &amp; Python</span><span class="mono">4 Weeks · 3 Lessons</span></div>
+              <h3 class="course-title"><a href="course-detail.html?id=python-ai-foundations">Applied Python &amp; AI Foundations</a></h3>
+              <p class="course-desc">Write clean Python scripts, process structured JSON data, and build resilient AI workflows.</p>
+              <div class="course-footer">
+                <a href="course-detail.html?id=python-ai-foundations" class="btn btn-primary btn-sm">Start Learning →</a>
+                <a href="quiz.html?course=python-ai-foundations" class="btn btn-outline btn-sm">Quiz</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <a href="course-detail.html?id=modern-web-dev" class="course-thumb">
+              <img src="images/course-web-dev.jpg" alt="HTML CSS Grid editor alongside a responsive website and mobile preview" loading="lazy">
+              <span class="course-level-badge">Beginner</span>
+            </a>
+            <div class="course-body">
+              <div class="course-meta-top"><span>Web Development</span><span class="mono">5 Weeks · 3 Lessons</span></div>
+              <h3 class="course-title"><a href="course-detail.html?id=modern-web-dev">Modern Web Dev: HTML, CSS &amp; JS</a></h3>
+              <p class="course-desc">Craft accessible, mobile-first interfaces with CSS Grid, dual themes, and interactive JavaScript.</p>
+              <div class="course-footer">
+                <a href="course-detail.html?id=modern-web-dev" class="btn btn-primary btn-sm">Start Learning →</a>
+                <a href="quiz.html?course=modern-web-dev" class="btn btn-outline btn-sm">Quiz</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <a href="course-detail.html?id=sql-data-essentials" class="course-thumb">
+              <img src="images/course-sql-data.jpg" alt="SQL JOIN queries, database schema diagram, and analytics charts" loading="lazy">
+              <span class="course-level-badge">Intermediate</span>
+            </a>
+            <div class="course-body">
+              <div class="course-meta-top"><span>Data &amp; SQL</span><span class="mono">4 Weeks · 2 Lessons</span></div>
+              <h3 class="course-title"><a href="course-detail.html?id=sql-data-essentials">SQL &amp; Data Essentials for Builders</a></h3>
+              <p class="course-desc">Design relational schemas, write analytical JOINs, and secure user data with Row-Level Security.</p>
+              <div class="course-footer">
+                <a href="course-detail.html?id=sql-data-essentials" class="btn btn-primary btn-sm">Start Learning →</a>
+                <a href="quiz.html?course=sql-data-essentials" class="btn btn-outline btn-sm">Quiz</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ask Anything Live AI Mentor Section -->
+    <section class="section section-subtle" id="ask-anything">
+      <div class="container">
+        <div class="panel-card reveal" style="padding:28px 22px;">
+          <div class="section-header" style="margin-bottom:16px;">
+            <div>
+              <span class="section-eyebrow">Hybrid AI Mentor</span>
+              <h2 class="section-title" style="font-size:clamp(1.65rem,3.5vw,2.3rem);">Ask anything, <em>online or offline.</em></h2>
+            </div>
+          </div>
+          <p style="color:var(--ink-secondary);margin:0 0 18px;max-width:640px;">
+            Get instant study guidance in Smart Offline Mode, or connect your personal Gemini API key privately inside Profile → Settings for live AI mentoring and custom quiz generation.
+          </p>
+
+          <form id="ask-demo-form" class="ask-form-row">
+            <input type="text" id="ask-demo-input" placeholder="e.g., How do I start learning Python &amp; AI?" aria-label="Ask a study question">
+            <button type="submit" class="btn btn-primary">Ask Mentor</button>
+          </form>
+
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;">
+            <button type="button" class="filter-pill" data-ask-preset="How do I start learning Python and AI?">Python &amp; AI roadmap</button>
+            <button type="button" class="filter-pill" data-ask-preset="How should I build my first web development portfolio?">Web dev portfolio</button>
+            <button type="button" class="filter-pill" data-ask-preset="What SQL skills matter most for real apps?">SQL essentials</button>
+            <button type="button" class="filter-pill" data-ask-preset="How can I land my first freelance client?">Freelance launch</button>
+          </div>
+
+          <div id="ask-demo-response" class="ask-response-box"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Platform Pillars -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Built for Learners &amp; Teachers</span>
+            <h2 class="section-title">Everything synced to your <em>private profile.</em></h2>
+          </div>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="panel-card" style="padding:22px;">
+            <span class="tag-pill" style="margin-bottom:10px;">Timed Quizzes</span>
+            <h3 style="font-family:var(--font-display);font-size:1.35rem;margin:6px 0 8px;">Interactive Quiz Arena</h3>
+            <p style="margin:0 0 14px;color:var(--ink-secondary);font-size:0.92rem;">Test recall with 20-second challenges, streak multipliers, and instant explanations—plus custom AI quizzes on any topic.</p>
+            <a href="quiz.html" class="btn btn-ghost btn-sm">Launch Quiz Arena →</a>
+          </article>
+
+          <article class="panel-card" style="padding:22px;">
+            <span class="tag-pill" style="margin-bottom:10px;">Private Workspace</span>
+            <h3 style="font-family:var(--font-display);font-size:1.35rem;margin:6px 0 8px;">Role-Based Profiles</h3>
+            <p style="margin:0 0 14px;color:var(--ink-secondary);font-size:0.92rem;">Students track real enrollments, scores, and badges; Teachers unlock Course Studio to publish new tracks directly to the catalog.</p>
+            <a href="signup.html" class="btn btn-ghost btn-sm">Create Account →</a>
+          </article>
+
+          <article class="panel-card" style="padding:22px;">
+            <span class="tag-pill" style="margin-bottom:10px;">Verified Credentials</span>
+            <h3 style="font-family:var(--font-display);font-size:1.35rem;margin:6px 0 8px;">Badges &amp; Certificates</h3>
+            <p style="margin:0 0 14px;color:var(--ink-secondary);font-size:0.92rem;">Zero fake data. Every badge and printable Skill Record reflects your actual completed lessons and verified quiz attempts.</p>
+            <a href="badges.html" class="btn btn-ghost btn-sm">Explore Badges →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Meadow CTA -->
+    <section class="cta-meadow-section">
+      <div class="cta-meadow-bg" style="background-image:url('images/cta-meadow-oil.jpg');" role="img" aria-label="Sunlit painted meadow horizon"></div>
+      <div class="cta-meadow-overlay"></div>
+      <div class="container cta-meadow-content">
+        <h2 class="section-title" style="color:#ffffff;font-size:clamp(1.9rem,4.5vw,3rem);margin-bottom:12px;">
+          Start building your verified skill record today.
+        </h2>
+        <p style="color:rgba(255,255,255,0.88);max-width:540px;margin:0 auto 24px;">
+          Create a free Student or Teacher profile in seconds. Every course enrollment, quiz score, and badge syncs privately to your account.
+        </p>
+        <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;">
+          <a href="signup.html" class="btn btn-tactile">Get Started Free →</a>
+          <a href="roadmap.html" class="btn btn-outline hero-btn-light">View Product Roadmap</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-lockup">
+        <img src="images/logo-mark.svg" alt="SkillArco Logo" class="brand-mark">
+        <span class="brand-wordmark">SkillArco</span>
+      </div>
+      <div class="footer-links">
+        <a href="courses.html">Courses</a>
+        <a href="quiz.html">Quiz Arena</a>
+        <a href="badges.html">Badges</a>
+        <a href="roadmap.html">Roadmap</a>
+        <a href="login.html">Log In</a>
+      </div>
+      <div class="footer-copy">© 2026 SkillArco. Learn, verify, and build real skills.</div>
+    </div>
+  </footer>
+  <script src="js/db.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

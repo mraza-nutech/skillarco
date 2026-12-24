@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Arena — SkillArco</title>
+  <meta name="description" content="Test your skills with timed interactive quizzes, live shrinking time bars, celebration feedback, and custom AI-generated topic checks.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-lockup" aria-label="SkillArco Home">
+        <img src="images/logo-mark.svg" alt="SkillArco Logo" class="brand-mark">
+        <span class="brand-wordmark">SkillArco</span>
+      </a>
+
+      <nav id="primary-nav-links" class="nav-links" aria-label="Primary Navigation">
+        <a href="courses.html">Courses</a>
+        <a href="quiz.html" class="active">Quiz Arena</a>
+        <a href="badges.html">Badges</a>
+        <a href="roadmap.html">Roadmap</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme"></button>
+        <div id="nav-auth-slot" class="nav-auth-desktop"></div>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-eyebrow">Timed Interactive Challenges</span>
+          <h1 class="section-title">SkillArco <em>Quiz Arena</em></h1>
+        </div>
+      </div>
+
+      <!-- Active Quiz Stage -->
+      <section id="quiz-stage" class="panel-card" style="padding:24px;margin-bottom:32px;">
+        <div style="text-align:center;padding:18px 8px;">
+          <h2 style="font-family:var(--font-display);font-size:1.55rem;margin:0 0 8px;">Build a custom AI quiz or launch a course challenge</h2>
+          <p style="margin:0;color:var(--ink-secondary);">Race the shrinking timer bar, build answer streaks, and sync every score automatically to your private profile.</p>
+        </div>
+      </section>
+
+      <!-- Interactive Custom AI Quiz Builder Wizard -->
+      <section class="panel-card" style="padding:24px;margin-bottom:36px;">
+        <span class="section-eyebrow">Interactive Quiz Builder</span>
+        <h2 style="font-family:var(--font-display);font-size:1.55rem;margin:0 0 6px;">Customize Your Smart Quiz</h2>
+        <p style="margin:0 0 20px;font-size:0.9rem;color:var(--ink-secondary);">
+          Choose your topic, difficulty, question count, and focus areas. Signed-in members with a Gemini key in <strong>Profile → Settings</strong> automatically get live JSON-structured AI questions.
+        </p>
+
+        <form id="custom-quiz-form">
+          <div class="qb-grid" style="margin-bottom:18px;">
+            <div class="form-group" style="margin:0;">
+              <label for="custom-quiz-topic">1. Main Topic or Skill</label>
+              <input type="text" id="custom-quiz-topic" placeholder="e.g., Python Dictionaries, CSS Grid, SQL JOINs..." required>
+            </div>
+
+            <div class="form-group" style="margin:0;">
+              <label for="custom-quiz-subtopics">2. Specific Sub-Topics (optional)</label>
+              <input type="text" id="custom-quiz-subtopics" placeholder="e.g., error handling, performance, async/await">
+            </div>
+
+            <div class="form-group" style="margin:0;">
+              <label>3. Difficulty Level</label>
+              <div class="qb-pill-row">
+                <button type="button" class="filter-pill" data-qb-diff="Beginner">Beginner</button>
+                <button type="button" class="filter-pill active" data-qb-diff="Intermediate">Intermediate</button>
+                <button type="button" class="filter-pill" data-qb-diff="Advanced">Advanced</button>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin:0;">
+              <label>4. Number of Questions</label>
+              <div class="qb-pill-row">
+                <button type="button" class="filter-pill" data-qb-count="3">3 Qs</button>
+                <button type="button" class="filter-pill active" data-qb-count="5">5 Qs</button>
+                <button type="button" class="filter-pill" data-qb-count="8">8 Qs</button>
+                <button type="button" class="filter-pill" data-qb-count="10">10 Qs</button>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin:0;">
+              <label>5. Focus Areas (select one or more)</label>
+              <div class="qb-pill-row">
+                <button type="button" class="filter-pill active" data-qb-focus="Core Concepts">Core Concepts</button>
+                <button type="button" class="filter-pill active" data-qb-focus="Real-World Scenarios">Real-World Scenarios</button>
+                <button type="button" class="filter-pill" data-qb-focus="Debugging & Edge Cases">Debugging</button>
+                <button type="button" class="filter-pill" data-qb-focus="Best Practices">Best Practices</button>
+              </div>
+            </div>
+
+            <div class="form-group" style="margin:0;">
+              <label>6. Timer Pace</label>
+              <div class="qb-pill-row">
+                <button type="button" class="filter-pill" data-qb-pace="15">15s Blitz</button>
+                <button type="button" class="filter-pill active" data-qb-pace="20">20s Standard</button>
+                <button type="button" class="filter-pill" data-qb-pace="30">30s Relaxed</button>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" id="generate-quiz-btn" class="btn btn-tactile">Generate Interactive Quiz →</button>
+          <div id="custom-quiz-status" class="mono" style="font-size:0.82rem;color:var(--ink-muted);margin-top:12px;"></div>
+        </form>
+      </section>
+
+      <!-- Course Quiz Cards -->
+      <section>
+        <h2 class="section-title" style="font-size:1.65rem;margin-bottom:18px;">Course <em>Quizzes</em></h2>
+        <div id="quiz-topic-grid" class="feature-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-lockup">
+        <img src="images/logo-mark.svg" alt="SkillArco Logo" class="brand-mark">
+        <span class="brand-wordmark">SkillArco</span>
+      </div>
+      <div class="footer-links">
+        <a href="courses.html">Courses</a>
+        <a href="quiz.html">Quiz Arena</a>
+        <a href="badges.html">Badges</a>
+        <a href="roadmap.html">Roadmap</a>
+      </div>
+      <div class="footer-copy">© 2026 SkillArco. Learn, verify, and build real skills.</div>
+    </div>
+  </footer>
+
+  <script src="js/db.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

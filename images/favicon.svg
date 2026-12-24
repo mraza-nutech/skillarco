@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <style>
+    .bg { fill: #F9F8F4; }
+    .arch { stroke: #121417; }
+    .ribbon { stroke: #C84320; }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #0E1014; }
+      .arch { stroke: #F4F3EE; }
+      .ribbon { stroke: #F06440; }
+    }
+  </style>
+  <rect class="bg" width="64" height="64" rx="14"/>
+  <path class="arch" d="M14 54V30C14 20.059 22.059 12 32 12C41.941 12 50 20.059 50 30V54" stroke-width="4.5" stroke-linecap="square"/>
+  <path class="arch" d="M22.5 54V31C22.5 25.753 26.753 21.5 32 21.5C37.247 21.5 41.5 25.753 41.5 31V54" stroke-width="3.8" stroke-linecap="square"/>
+  <path class="ribbon" d="M14 31C14 39.5 25 39.5 32 42C39 44.5 41.5 47.5 41.5 54" stroke-width="5.2" stroke-linecap="square"/>
+  <path class="ribbon" d="M22.5 31C22.5 36.5 31.5 36.5 39.5 39.8C46 42.5 50 46 50 54" stroke-width="4.2" stroke-linecap="square"/>
+</svg>

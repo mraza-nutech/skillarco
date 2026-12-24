@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" aria-hidden="true">
+  <!-- Outer Architectural Arch -->
+  <path d="M12 56V30C12 18.954 20.954 10 32 10C43.046 10 52 18.954 52 30V56" stroke="currentColor" stroke-width="4.5" stroke-linecap="square"/>
+  <!-- Inner Concentric Arch -->
+  <path d="M21 56V31C21 24.925 25.925 20 32 20C38.075 20 43 24.925 43 31V56" stroke="currentColor" stroke-width="4" stroke-linecap="square"/>
+  <!-- Flowing Vermilion S-Bridge Ribbon -->
+  <path d="M12 31C12 40 24 40 32 42.5C40 45 43 48 43 56" stroke="#C84320" stroke-width="5.5" stroke-linecap="square"/>
+  <path d="M21 31C21 37 31 37 40 40.5C47 43.2 52 47 52 56" stroke="#C84320" stroke-width="4.5" stroke-linecap="square"/>
+</svg>

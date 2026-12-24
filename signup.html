@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Account — SkillArco</title>
+  <meta name="description" content="Create your private Student or Teacher account on SkillArco to sync courses, quiz scores, and verified badges.">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-lockup" aria-label="SkillArco Home">
+        <img src="images/logo-mark.svg" alt="SkillArco Logo" class="brand-mark">
+        <span class="brand-wordmark">SkillArco</span>
+      </a>
+
+      <nav id="primary-nav-links" class="nav-links" aria-label="Primary Navigation">
+        <a href="courses.html">Courses</a>
+        <a href="quiz.html">Quiz Arena</a>
+        <a href="badges.html">Badges</a>
+        <a href="roadmap.html">Roadmap</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle theme"></button>
+        <div id="nav-auth-slot" class="nav-auth-desktop"></div>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container" style="max-width:540px;">
+      <div id="already-signed-in" class="panel-card" style="display:none;padding:16px 18px;margin-bottom:18px;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;"></div>
+
+      <section class="panel-card" style="padding:28px 22px;">
+        <span class="section-eyebrow">Private Member Workspace</span>
+        <h1 class="section-title" style="font-size:clamp(1.7rem,4vw,2.2rem);margin-bottom:6px;">Create your <em>SkillArco</em> account</h1>
+        <p style="color:var(--ink-secondary);margin:0 0 22px;font-size:0.92rem;">
+          You'll be redirected straight to your private profile URL with clean, zero-placeholder progress tracking.
+        </p>
+
+        <form id="signup-form" novalidate>
+          <input type="hidden" id="signup-role" value="Student">
+
+          <div class="form-group">
+            <label>Account Role</label>
+            <div class="role-switch">
+              <button type="button" class="role-btn active" data-role="Student">Student</button>
+              <button type="button" class="role-btn" data-role="Teacher">Teacher</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" placeholder="Enter your full name" autocomplete="name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="signup-email">Email Address</label>
+            <input type="email" id="signup-email" placeholder="you@example.com" autocomplete="email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="signup-focus" id="focus-label">Primary Learning Goal</label>
+            <input type="text" id="signup-focus" placeholder="e.g., AI Engineering, Full-Stack Web, Freelancing">
+          </div>
+
+          <div class="form-group">
+            <label for="signup-password">Password</label>
+            <input type="password" id="signup-password" placeholder="At least 8 characters" autocomplete="new-password" required>
+            <div style="height:6px;background:var(--bg-subtle);border-radius:999px;overflow:hidden;margin-top:8px;">
+              <div id="pw-strength-bar" style="height:100%;width:0%;transition:width 200ms ease,background 200ms ease;"></div>
+            </div>
+            <div id="pw-strength-text" style="font-size:0.78rem;color:var(--ink-muted);margin-top:4px;">Enter at least 8 characters</div>
+          </div>
+
+          <div class="form-group">
+            <label for="signup-confirm">Confirm Password</label>
+            <input type="password" id="signup-confirm" placeholder="Re-enter your password" autocomplete="new-password" required>
+          </div>
+
+          <div id="signup-error" style="display:none;padding:10px 12px;border-radius:10px;background:var(--danger-soft);color:var(--danger);font-size:0.86rem;margin-bottom:14px;"></div>
+
+          <button type="submit" id="signup-submit" class="btn btn-tactile" style="width:100%;justify-content:center;">
+            Create Private Account →
+          </button>
+        </form>
+
+        <p style="text-align:center;font-size:0.9rem;color:var(--ink-secondary);margin:20px 0 0;">
+          Already have an account? <a href="login.html" style="color:var(--accent-primary);font-weight:600;">Log in</a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand-lockup">
+        <img src="images/logo-mark.svg" alt="SkillArco Logo" class="brand-mark">
+        <span class="brand-wordmark">SkillArco</span>
+      </div>
+      <div class="footer-links">
+        <a href="courses.html">Courses</a>
+        <a href="quiz.html">Quiz Arena</a>
+        <a href="badges.html">Badges</a>
+        <a href="roadmap.html">Roadmap</a>
+      </div>
+      <div class="footer-copy">© 2026 SkillArco. Learn, verify, and build real skills.</div>
+    </div>
+  </footer>
+  <script src="js/db.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
